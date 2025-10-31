@@ -1,0 +1,434 @@
+*{
+padding:0;
+margin:0;
+text-decoration:none;
+list-style-type:none;
+}
+
+body{
+font-family:Arial, Tw Can MT, sans-serif;
+}
+
+.navber1{
+display:flex;
+justify-content:space-evenly;
+border-bottom:1px solid #dbd6d6;
+padding:12px;
+gap:10rem;
+font-size:13px;
+}
+
+.nav1 ul{
+display:flex;
+justify-content:inline-block;
+gap:15px;
+}
+
+.capital-logo{
+width:70%;
+}
+
+.navber2{
+display:flex;
+justify-content:space-evenly;
+align-items:center;
+padding:12px;
+font-size:13px;
+}
+
+.nav2 ul{
+display:flex;
+gap:15px;
+font-weight:bold;
+}
+
+.font-icons{
+padding-left:15px;
+}
+
+.sale{
+text-align:center;
+background-color:black;
+padding:6px;
+color:white;
+font-size:13px;
+}
+
+.shop-now{
+color:yellow;
+text-decoration:underline;
+}
+
+.banner{
+display:flex;
+justify-content:center;
+align-items:center;
+background-image:url("./image/ladyblue (2).png");
+width:100%;
+height:60vh;
+background-repeat:no-repeat;
+background-size:cover;
+overflow:hidden;
+}
+
+.bann-display{
+text-align:center;
+margin-left:50%;
+}
+
+.cons{
+display:flex;
+justify-content:center;
+}
+
+.fashion{
+font-size:x-large;
+color:red;
+}
+
+.minimal{
+font-size:xx-large;
+padding:10px;
+}
+
+.consec{
+width:80%;
+padding-bottom:40px;
+}
+
+.shop-now-button{
+padding:10px 30px;;
+border:none;
+background:black;
+color:white;
+font-size:large;
+}
+
+.red{
+width:20%;
+}
+
+.comp-banner{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:20px;
+}
+
+.banner2{
+background-image:url("./image/redshir.png");
+background-repeat:no-repeat;
+height:15rem;
+width:15rem;
+display:flex;
+justify-content:center;
+overflow:hidden;
+}
+
+.banner3{
+background-image:url("./image/brownb.png");
+background-repeat:no-repeat;
+background-size:cover;
+height:15rem;
+width:15rem;
+display:flex;
+justify-content:center;
+overflow:hidden;
+}
+
+.banner4{
+background-image:url("./image/pinkoutfit (2).png");
+background-repeat:no-repeat;
+background-size:cover;
+height:15rem;
+width:15rem;
+display:flex;
+justify-content:center;
+overflow:hidden;
+}
+
+.men-fas{
+padding-top: 12rem;
+color: white;
+font-weight: bold;
+}
+
+.fas-colo{
+background-color: #000000bf;
+width: 10rem;
+text-align: center;
+box-shadow: 0px 7px 70px 83px #000000c7;
+}
+
+.trending{
+align-items:center;
+display:flex;
+justify-content:center;
+}
+
+.trendi{
+display:flex;
+justify-content:space-evenly;
+align-items:center;
+font-weight:bold;
+
+}
+
+.bor{
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.border{
+display:flex;
+justify-content:center;
+align-items:center;
+border-bottom:1px solid  #dbdbdb;
+width:74%;
+padding:9px;
+}
+
+.tren-h3{
+margin-right:10rem;
+}
+
+.trending-list{
+display:flex;
+gap:20px;
+}
+
+.trending-list li a{
+color:black;
+}
+
+.men{
+color: red;
+border-bottom: 1px solid red;
+padding: 20px;
+}
+
+section{
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding-top:20px;
+}
+
+.image-1{
+width:80%;
+}
+
+.cashm{
+font-size:small;
+font-weight:bold;
+}
+
+.amount{
+display:inline-flex;
+font-size:small;
+font-weight:bold;
+gap:20px;
+}
+
+.amo{
+color: tan;
+text-decoration: line-through;
+}
+
+.compi-imag{
+display:flex;
+width: 80%;
+margin-bottom:30px;
+}
+
+#customers{
+margin: 5% 0;
+background-color:#f1e5da;
+padding:50px;
+}
+
+.custo{
+text-align:center;
+margin-bottom:30px;
+font-size:x-large;
+}
+
+.everyb{
+display: flex;
+justify-content: center;
+}
+
+.everybo{
+width:40%;
+font-size:small;
+text-align:center;
+}
+
+.designer{
+display:flex;
+justify-content:center;
+align-items:center;
+padding-top:20px;
+font-size:small;
+gap:20px;
+font-weight:bold;
+}
+
+.abasi{
+color:#d41f1f;
+}
+
+.flori{
+color:#d41f1f;
+}
+
+.you-may-like{
+text-align:center;
+}
+
+.news{
+text-align:center;
+}
+
+.redbottle{
+width:100%;
+}
+
+.fashion-tips{
+font-size:small;
+color:grey;
+padding:5px 0px;
+}
+
+.what{
+font-weight:bold;
+padding:5px 0px;
+}
+
+.consectetur{
+padding:5px 0px;
+font-size:small;
+color:grey;
+}
+
+.read-more{
+padding:5px 0px;
+font-size:small;
+font-weight:bold;
+text-decoration:underline;
+}
+
+.compaine{
+background-color: #e7e5e1;
+padding-top: 50px;
+}
+
+.compai{
+display:flex;
+justify-content: center;
+align-items: center;
+padding: 30px 75px;
+gap: 2rem;
+}
+
+.services{
+display: flex;
+justify-content: center;
+padding: 30px;
+align-items: center;
+text-align: center;
+gap: 5rem;
+}
+
+.fast{
+font-weight:bold;
+padding:5px;
+}
+
+.delivery{
+color:grey;
+font-size:13px;
+}
+
+.las-banner{
+display:flex;
+justify-content:center;
+align-items:center;
+background-color:black;
+padding:30px 0px;
+gap:5rem;
+}
+
+.subsc{
+font-size:20px;
+font-weight:bold;
+color:white;
+padding-bottom:10px;
+}
+
+.subb-p{
+font-size:10px;
+color:white;
+}
+
+#email{
+padding:8px;
+width: 10rem;
+}
+
+.sub-button{
+padding: 10px;
+background-color: red;
+border: none;
+color: white;
+font-weight: bold;
+}
+
+.com-button{
+padding-right:50px;
+}
+
+.font-aw{
+color:white;
+}
+
+.dis-bann{
+display:flex;
+justify-content: space-evenly;
+align-items: center;
+font-size: 15px;
+background-color:black;
+padding:30px 0px 50px 0px;
+}
+
+.ban-logo2{
+width:15%;
+background-color:white;
+padding:10px;
+border-radius:10px;
+}
+
+.shop-men{
+font-weight:bold;
+padding:3px;
+text-align:center;
+color:white;
+background-color:#6c3737;
+border-radius:5px;
+}
+
+.lis-bann{
+font-size:12px;
+color:white;
+padding:10px;
+}
+
+.origi-fota{
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+background-color:#d6c5b6;
+}

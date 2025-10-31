@@ -1,0 +1,49 @@
+﻿@media (max-width:375px){
+.navber1{
+padding:0;
+gap:0;
+}
+
+.navber2{
+position:relative;
+height:60px;
+}
+
+.nav1 ul{
+width:35%;
+flex-direction:column;
+position:absolute;
+background:gray;
+border-radius:10px;
+top:15%;
+}
+
+.logo{
+width:130px;
+height:50px;	
+position:absolute;
+left:10px
+}
+
+
+.capital-logo{
+width:100%;
+}
+
+.nav2 ul{
+width:35%;
+flex-direction:column;
+position:absolute;
+background: gray;
+border-radius:10px;
+top:15%;
+display:none;
+}
+
+
+
+}
+
+@media (max-width:320px){
+
+}
